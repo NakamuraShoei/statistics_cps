@@ -1,0 +1,1 @@
+Wrote 1924 rows -> /mnt/jet12/nakamura/search/3track_data/output/csv/besttrack_min.csv

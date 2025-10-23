@@ -1,0 +1,1 @@
+/var/spool/torque/mom_priv/jobs/7919.gale.SC: 行 10: python3: コマンドが見つかりません

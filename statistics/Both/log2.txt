@@ -1,0 +1,8 @@
+make_summary_panel_from_log.py:195: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.tight_layout(rect=[0,0,1,0.96])
+posx and posy should be finite values
+posx and posy should be finite values
+posx and posy should be finite values
+posx and posy should be finite values
+[WARN] agree_th がログから取得できなかったため 20.0 hPa を使用します。
+[SAVED] /mnt/jet12/nakamura/search/3track_data/script/statistics/Both/fig_summary_20251011T064712Z/summary_panel.png

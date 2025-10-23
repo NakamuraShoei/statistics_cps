@@ -1,0 +1,43 @@
+=== 設定 ===
+一致閾値: |RRA - BT| <= 20.0 hPa
+総件数（突合後）: 907  / 一致件数: 464
+
+=== lag_B_to_cold_h（B先行ケース）===
+
+[ALL] N=306
+  mean=38.24  95%CI[34.35, 42.39]
+  median=30.00  95%CI[24.00, 30.00]
+  IQR=[18.00, 48.00]  std=36.17
+
+[AGREE20] N=141
+  mean=39.74  95%CI[33.70, 46.55]
+  median=30.00  95%CI[24.00, 36.00]
+  IQR=[18.00, 48.00]  std=38.70
+
+=== lag_cold_to_B_h（寒核先行ケース）===
+
+[ALL] N=87
+  mean=28.07  95%CI[20.90, 36.69]
+  median=12.00  95%CI[12.00, 24.00]
+  IQR=[6.00, 36.00]  std=38.27
+
+[AGREE20] N=53
+  mean=32.83  95%CI[21.85, 46.64]
+  median=18.00  95%CI[12.00, 24.00]
+  IQR=[6.00, 36.00]  std=47.12
+
+=== 順序タイプの比率 ===
+ ALL    : {'ASYM→COLD': 0.33737596471885334, 'COLD→ASYM': 0.09592061742006615, 'SIMULTANEOUS': 0.06835722160970231, 'NO_ET': 0.49834619625137816}
+ AGREE20: {'ASYM→COLD': 0.30387931034482757, 'COLD→ASYM': 0.11422413793103449, 'SIMULTANEOUS': 0.08836206896551724, 'NO_ET': 0.49353448275862066}
+
+=== ET率（完了あり） ===
+ ALL    : 0.568
+ AGREE20: 0.578
+
+=== 相関（Spearman: dP と各ラグ） ===
+  dP vs lag_B_to_cold_h : -0.019
+  dP vs lag_cold_to_B_h : -0.054
+Saved: /mnt/jet12/nakamura/search/3track_data/output/fig/cps_stats/2/hist_lag_B_to_cold_h.png
+Saved: /mnt/jet12/nakamura/search/3track_data/output/fig/cps_stats/2/hist_lag_cold_to_B_h.png
+Saved: /mnt/jet12/nakamura/search/3track_data/output/fig/cps_stats/2/box_lag_B_to_cold_h.png
+Saved: /mnt/jet12/nakamura/search/3track_data/output/fig/cps_stats/2/box_lag_cold_to_B_h.png
